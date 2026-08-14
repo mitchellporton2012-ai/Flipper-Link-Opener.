@@ -1,0 +1,35 @@
+REM === Wake PC ===
+DELAY 500
+CTRL ALT DEL
+DELAY 500
+ESC
+DELAY 500
+
+REM === Open Run ===
+GUI r
+DELAY 300
+
+REM === Try Chrome ===
+STRING chrome
+ENTER
+DELAY 2000
+
+REM === Try Edge if Chrome failed ===
+GUI r
+DELAY 300
+STRING msedge
+ENTER
+DELAY 2000
+
+REM === New tab ===
+CTRL t
+DELAY 500
+
+REM === URL bar ===
+CTRL l
+DELAY 300
+
+REM === Paste your link ===
+STRING YOUR_LINK_HERE
+DELAY 300
+ENTER
