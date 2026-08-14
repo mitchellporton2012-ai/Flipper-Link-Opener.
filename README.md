@@ -1,3 +1,8 @@
+Flipper Link Opener
+
+A simple script that opens any website you paste into it.
+You insert your link inside the script,                                                                                                                       upload it to your Flipper Zero,                                                                                                                                  and when you run it,                                                                                                                                              it opens a new browser tab and goes directly to your website.
+
 README
 
 📥 Installation
@@ -16,3 +21,6 @@ README
 6. Run it
 
 7. Congratulations — you can now open ANY website through your Flipper 🤑
+
+
+   this is My first ever github Project!
